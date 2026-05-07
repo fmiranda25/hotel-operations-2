@@ -1,4 +1,5 @@
 package com.pluralsight;
+import java.time.LocalTime;
 
 public class Employee {
     private String employeeId;
@@ -60,4 +61,26 @@ public class Employee {
         return hoursWorked;
     }
 
+    public int punchTimeCard() {
+        LocalTime startTime = LocalTime.parse("09:00:01");
+        LocalTime endTime = LocalTime.parse("17:09:30");
+
+        int punchIn = startTime.getHour();
+        int punchOut = endTime.getHour();
+
+        return punchOut - punchIn;
+    }
+
+
+
 }
+
+
+
+
+
+
+
+
+
+

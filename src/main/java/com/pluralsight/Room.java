@@ -5,18 +5,12 @@ public class Room {
     private double price;
     private boolean occupied;
     private boolean dirty;
-    private boolean available;
 
-    public Room() {
-
-    }
-
-    public Room(String size, double price, boolean occupied, boolean dirty, boolean available) {
+    public Room(String size, double price, boolean occupied, boolean dirty) {
         this.size = size;
         this.price = price;
         this.occupied = occupied;
         this.dirty = dirty;
-        this.available = available;
     }
 
     public String getSize() {
